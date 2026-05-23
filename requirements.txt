@@ -1,9 +1,3 @@
-1. Open new Notepad
-2. Type exactly:
-     flask==2.3.3
-     flask-cors==4.0.0
-     requests==2.31.0
-3. Save As → master-api folder
-4. File name: requirements.txt
-5. Save type: All Files
-6. Click Save
+flask==2.3.3
+flask-cors==4.0.0
+requests==2.31.0
